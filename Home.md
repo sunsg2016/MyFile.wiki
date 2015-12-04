@@ -1,1 +1,3 @@
-Welcome to the Hello-world- wiki!
+# JAVA BASE!
+
+1.
