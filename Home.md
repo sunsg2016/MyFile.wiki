@@ -4,7 +4,7 @@
 1.同时声明和创建数组
 int num[] = new int[5];
 int k[]=new int[] {0,1,2,3,4};
-**int k=new int[5] {0,1,2,3,4} **//Wrong, will not compile!
+int k=new int[5] {0,1,2,3,4} //Wrong, will not compile!
 
 2.
 方括号也可以放在数据类型后面或者数组名后面。下面的两种都是合法的:
